@@ -1,4 +1,5 @@
-My Cycles is a period tracker app with features:
+My Cycles-period tracker app
+Following
 
 * Period Start
 * Cycle Length
